@@ -1,2 +1,2 @@
 # ctf-authoring
-authored prob for ctf
+策問担当した問題一覧
